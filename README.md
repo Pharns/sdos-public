@@ -72,11 +72,15 @@ These are open problems being actively investigated:
 
 ## Patent Notice
 
-SDOS is the subject of five USPTO provisional patent applications (Nos. 64/029,300, 64/049,300, 64/067,427, 64/069,200, and 64/076,620), the first filed April 4, 2026, covering runtime governance architecture for autonomous AI agent systems. This repository contains no implementation code or patentable details — it serves as a public-facing description of the system's purpose and research direction.
+SDOS is the subject of five USPTO provisional patent applications, the first filed April 4, 2026, covering runtime governance architecture for autonomous AI agent systems. This repository contains no implementation code or patentable details — it serves as a public-facing description of the system's purpose and research direction.
 
 ## Contact
 
-Built and operated by a solo practitioner working at the intersection of cybersecurity architecture, AI agent systems, and governance engineering. For research collaboration or technical discussion, reach out via the contact information on the associated GitHub profile.
+Built and operated by a solo practitioner working at the intersection of cybersecurity architecture, AI agent systems, and governance engineering.
+
+My perspective comes from working across the autonomy continuum: automation → autonomy → AI, from sUAS and physical autonomous systems to cybersecurity and digital AI agents.
+
+For research collaboration or technical discussion, reach out via the contact information on the associated GitHub profile.
 
 ## License
 
