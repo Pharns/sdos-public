@@ -76,9 +76,11 @@ SDOS is the subject of five USPTO provisional patent applications, the first fil
 
 ## Contact
 
-Built and operated by a solo practitioner working at the intersection of cybersecurity architecture, AI agent systems, and governance engineering.
+I'm Pharns Genece: cybersecurity architect, named inventor on five USPTO provisional patent applications, and founder of AAM Cyber. I build governance for systems that act on their own.
 
 My perspective comes from working across the autonomy continuum: automation → autonomy → AI, from sUAS and physical autonomous systems to cybersecurity and digital AI agents.
+
+Physical autonomy taught the rule first: a machine with authority to act needs its limits enforced before it moves, not reviewed after it fails. This framework carries that rule into AI agents: governance at the point of action, whatever the substrate.
 
 For research collaboration or technical discussion, reach out via the contact information on the associated GitHub profile.
 
